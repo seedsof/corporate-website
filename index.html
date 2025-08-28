@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>株式会社 SEEDS OF</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="株式会社 SEEDS OF 公式サイト" />
+  <meta name="theme-color" content="#69acb8" />
+
+  <!-- OGP (最低限) -->
+  <meta property="og:title" content="株式会社 SEEDS OF" />
+  <meta property="og:description" content="株式会社 SEEDS OF 公式サイト" />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon（インラインSVG）-->
+  <link rel="icon" type="image/svg+xml"
+        href='data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><rect width="256" height="256" rx="48" fill="%2369acb8"/><g fill="%23ffffff"><circle cx="88" cy="96" r="28"/><circle cx="168" cy="160" r="28"/><path d="M72 176c40-24 72-56 112-80" stroke="%23ffffff" stroke-width="18" fill="none" stroke-linecap="round"/></g></svg>' />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" data-menu-state="closed">
+    <div class="header-inner">
+      <!-- ロゴ -->
+      <a href="./" class="brand" aria-label="トップへ">
+        <img src="logo.png" alt="株式会社 SEEDS OF ロゴ" class="brand-logo" />
+      </a>
+
+      <!-- ハンバーガー（スマホ表示。SVGアニメで綺麗に→X） -->
+      <button class="menu-toggle" id="menu-toggle"
+              aria-label="メニューを開閉"
+              aria-controls="main-nav"
+              aria-expanded="false">
+        <svg class="menu-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+          <path class="line top" d="M4 7 H20" />
+          <path class="line middle" d="M4 12 H20" />
+          <path class="line bottom" d="M4 17 H20" />
+        </svg>
+      </button>
+
+      <!-- ナビ（1つだけ。デスクトップは横並び、モバイルはヘッダ直下にドロップダウン表示） -->
+      <nav class="main-nav" id="main-nav" aria-label="主要メニュー">
+        <ul>
+          <li><a href="?tab=about" data-tab-link="about">会社情報</a></li>
+          <li><a href="?tab=disclosure" data-tab-link="disclosure">電子公告</a></li>
+          <li><a href="?tab=privacy" data-tab-link="privacy">個人情報保護方針</a></li>
+          <li><a href="?tab=contact" data-tab-link="contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main id="app" class="container" tabindex="-1">
+    <!-- 会社情報 -->
+    <section id="tab-about" class="tab-panel" role="region" aria-labelledby="tablabel-about" hidden>
+      <h1 id="tablabel-about" class="visually-hidden">会社情報</h1>
+      <div class="about-grid">
+        <div class="about-image">
+          <!-- 簡易イメージ（インラインSVG） -->
+          <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" class="hero-illus" role="img" aria-labelledby="aboutimg-title">
+            <title id="aboutimg-title">会社イメージ</title>
+            <defs>
+              <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#69acb8"/>
+                <stop offset="1" stop-color="#8bd0db"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="300" rx="16" fill="url(#g)"/>
+            <g fill="#fff" opacity="0.9">
+              <circle cx="90" cy="160" r="28"/>
+              <circle cx="150" cy="120" r="18"/>
+              <circle cx="240" cy="190" r="24"/>
+              <circle cx="300" cy="130" r="16"/>
+            </g>
+          </svg>
+        </div>
+        <div class="about-content">
+          <h2>株式会社 SEEDS OF</h2>
+          <dl class="kv">
+            <div><dt>設立</dt><dd>2023年4月1日</dd></div>
+            <div><dt>所在地</dt><dd>東京都千代田区〇〇 1-2-3</dd></div>
+            <div><dt>代表者</dt><dd>代表取締役 山田 太郎</dd></div>
+            <div><dt>事業内容</dt><dd>ソフトウェア開発、クラウドソリューション、技術コンサルティング</dd></div>
+            <div><dt>資本金</dt><dd>10,000,000円</dd></div>
+            <div><dt>主要取引先</dt><dd>〇〇株式会社、△△株式会社 ほか</dd></div>
+            <div><dt>連絡先</dt><dd>info@example.com</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 電子公告 -->
+    <section id="tab-disclosure" class="tab-panel" role="region" aria-labelledby="tablabel-disclosure" hidden>
+      <h1 id="tablabel-disclosure">電子公告</h1>
+      <p class="muted">以下はサンプルです。実際の公告内容・PDF等は各項目に添付してください。</p>
+      <ul class="notices">
+        <li>
+          <article>
+            <header>
+              <h3>第3期 決算公告</h3>
+              <time datetime="2025-06-30">2025年6月30日</time>
+            </header>
+            <p>当社第3期計算書類（貸借対照表・損益計算書）を公告します。</p>
+            <a class="btn" href="#" aria-disabled="true">PDF（準備中）</a>
+          </article>
+        </li>
+        <li>
+          <article>
+            <header>
+              <h3>吸収合併公告（該当なし・ダミー）</h3>
+              <time datetime="2024-12-15">2024年12月15日</time>
+            </header>
+            <p>本公告はダミーです。必要に応じて適法な文面へ差し替えてください。</p>
+            <a class="btn" href="#" aria-disabled="true">公告書面（準備中）</a>
+          </article>
+        </li>
+        <li>
+          <article>
+            <header>
+              <h3>新株発行に関する公告（ダミー）</h3>
+              <time datetime="2024-08-10">2024年8月10日</time>
+            </header>
+            <p>発行条件・払込期日等の詳細はPDFをご確認ください（ダミー）。</p>
+            <a class="btn" href="#" aria-disabled="true">PDF（準備中）</a>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 個人情報保護方針（スタブ） -->
+    <section id="tab-privacy" class="tab-panel" role="region" aria-labelledby="tablabel-privacy" hidden>
+      <h1 id="tablabel-privacy">個人情報保護方針</h1>
+      <div class="card">
+        <p>ここに個人情報保護方針の本文を掲載します。<br />
+        制定日・改定日、利用目的、第三者提供、委託、安全管理、開示等請求窓口、クッキー等の取扱い、問い合わせ先等を記載してください。</p>
+      </div>
+    </section>
+
+    <!-- お問い合わせ -->
+    <section id="tab-contact" class="tab-panel" role="region" aria-labelledby="tablabel-contact" hidden>
+      <h1 id="tablabel-contact">お問い合わせ</h1>
+      <div class="gform-wrap">
+        <iframe
+          title="お問い合わせフォーム（Google Forms）"
+          class="gform-iframe"
+          src="https://docs.google.com/forms/d/e/1FAIpQLScn3pQdV8u3cGJ4r3VQf1eX6JzJ7rX3m9dTST_DEMO/viewform?embedded=true"
+          loading="lazy">
+        </iframe>
+        <noscript>
+          <p>フォームの表示にはJavaScriptが必要です。<a href="https://docs.google.com/forms" target="_blank" rel="noopener">こちら</a>から別タブで開いてください。</p>
+        </noscript>
+        <div class="contact-fallback" id="contact-fallback" hidden>
+          <div class="card">
+            <h2>フォームが読み込めない場合</h2>
+            <p>お手数ですが、以下のメールアドレスまでご連絡ください。</p>
+            <p><a class="btn" href="mailto:info@example.com?subject=%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%28Web%29">info@example.com にメールする</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> 株式会社 SEEDS OF</small>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
