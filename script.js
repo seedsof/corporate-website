@@ -26,7 +26,8 @@
       if (isCurrent) { a.setAttribute("aria-current", "page"); a.tabIndex = -1; }
       else { a.removeAttribute("aria-current"); a.tabIndex = 0; }
     });
-    const app = qs("#app"); if (app) app.focus();
+    // disable auto focus
+    // const app = qs("#app"); if (app) app.focus();
   }
 
   function navigateTo(tab, replace = false) {
